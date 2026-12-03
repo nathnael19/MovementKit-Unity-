@@ -1,0 +1,17 @@
+{
+  "name": "com.nathnael19.movementkit",
+  "version": "0.1.0",
+  "displayName": "MovementKit",
+  "description": "Reusable CharacterController-based 3D character movement modules.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.inputsystem": "1.7.0"
+  },
+  "samples": [
+    {
+      "displayName": "Basic Scene",
+      "description": "A small script and setup guide for trying MovementKit in a fresh scene.",
+      "path": "Samples~/BasicScene"
+    }
+  ]
+}
